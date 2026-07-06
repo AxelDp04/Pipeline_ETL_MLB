@@ -1,0 +1,12 @@
+# Entorno virtual
+.venv/
+
+# Variables de entorno
+.env
+
+# Archivos compilados
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/

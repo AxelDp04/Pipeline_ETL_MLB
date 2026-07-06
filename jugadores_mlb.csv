@@ -1,0 +1,168 @@
+puesto,nombre,pais,edad,lugar_nacimiento,debut_mlb
+1,Manny Machado,República Dominicana,33,"San Diego, California (Origen dominicano)",2012-05-23
+2,Carlos Santana,República Dominicana,40,"San Pedro de Macorís, República Dominicana",2010-05-17
+3,Eugenio Suárez,Venezuela,34,"Puerto Ordaz, Venezuela",2014-06-04
+4,Salvador Pérez,Venezuela,36,"Valencia, Venezuela",2011-08-10
+5,Marcell Ozuna,República Dominicana,35,"Santo Domingo, República Dominicana",2013-04-30
+2,Carlos Santana,República Dominicana,40,"San Pedro de Macorís, República Dominicana",2010-05-17
+6,José Ramírez,República Dominicana,33,"Baní, República Dominicana",2013-09-01
+7,Francisco Lindor,Puerto Rico,32,"Caguas, Puerto Rico",2015-06-14
+8,Jose Altuve,Venezuela,36,"Maracay, Venezuela",2011-03-04
+9,Juan Soto,República Dominicana,27,"Santo Domingo, República Dominicana",2018-05-20
+10,Rafael Devers,República Dominicana,29,"Sánchez, República Dominicana",2017-08-13
+11,Teoscar Hernández,República Dominicana,33,"Santiago, República Dominicana",2016-07-03
+12,Jorge Soler,Cuba,34,"La Habana, Cuba",2014-08-27
+13,Xander Bogaerts,Aruba,33,"Oranjestad, Aruba",2013-08-19
+9,Juan Soto,República Dominicana,27,"Santo Domingo, República Dominicana",2018-05-20
+14,Carlos Correa,Puerto Rico,31,"Ponce, Puerto Rico",2015-06-08
+15,Yordan Alvarez,Cuba,29,"Las Tunas, Cuba",2019-06-09
+16,Gary Sánchez,República Dominicana,33,"Santo Domingo, República Dominicana",2015-10-03
+17,Eddie Rosario,Puerto Rico,33,"Bayamón, Puerto Rico",2014-09-01
+18,Amed Rosario,República Dominicana,30,"Santiago, República Dominicana",2018-05-22
+19,Ronald Acuña Jr.,Venezuela,28,"La Guaira, Venezuela",2018-08-13
+20,Willson Contreras,Venezuela,34,"Puerto Cabello, Venezuela",2016-04-11
+21,Ketel Marte,República Dominicana,32,"Nizao, República Dominicana",2015-06-08
+22,Vladimir Guerrero Jr.,Canadá,27,"Montreal, Canadá (Origen dominicano)",2019-04-26
+23,Ehire Adrianza,Venezuela,31,"Acarigua, Venezuela",2017-04-03
+24,Jean Segura,República Dominicana,37,"Santo Domingo, República Dominicana",2011-06-08
+25,Adolis García,Cuba,33,"Ciego de Ávila, Cuba",2016-08-31
+26,Gleyber Torres,Venezuela,29,"Caracas, Venezuela",2018-04-22
+27,Lourdes Gurriel Jr.,Cuba,32,"Sancti Spíritus, Cuba",2018-06-30
+28,Randy Arozarena,Cuba,31,"Pinar del Río, Cuba",2019-08-05
+19,Ronald Acuña Jr.,Venezuela,28,"La Guaira, Venezuela",2018-08-13
+29,Thairo Estrada,Venezuela,29,"San Felipe, Venezuela",2019-05-13
+30,Jeimer Candelario,República Dominicana,32,"San Pedro de Macorís, República Dominicana",2016-07-03
+31,Alex Verdugo,México,27,"Hermosillo, México",2020-08-17
+32,Harold Ramírez,Colombia,30,"Cartagena, Colombia",2018-05-27
+33,Eloy Jiménez,República Dominicana,32,"Santo Domingo, República Dominicana",2018-06-20
+34,Christian Vázquez,Puerto Rico,36,"Bayamón, Puerto Rico",2014-03-21
+35,Aledmys Díaz,Cuba,31,"Santa Clara, Cuba",2017-04-03
+36,Raimel Tapia,República Dominicana,31,"Santiago, República Dominicana",2016-04-03
+37,Andrés Giménez,Venezuela,27,"Barquisimeto, Venezuela",2020-07-23
+38,Leody Taveras,República Dominicana,30,"Sabana Grande de Boyá, República Dominicana",2021-06-13
+39,Luis Arráez,Venezuela,28,"Puerto Cabello, Venezuela",2019-09-03
+40,José Siri,República Dominicana,27,"Nizao, República Dominicana",2021-09-02
+41,Elly De La Cruz,República Dominicana,24,"Sabana Grande de Palenque, República Dominicana",2023-06-06
+42,Ender Inciarte,Venezuela,31,"Anaco, Venezuela",2014-05-17
+43,Alejandro Kirk,México,27,"Tijuana, México",2020-09-12
+44,Yoán Moncada,Cuba,28,"Ciego de Ávila, Cuba",2020-07-24
+45,Gabriel Moreno,Venezuela,26,"Barquisimeto, Venezuela",2022-06-11
+46,mj melendez,Puerto Rico,27,"Miami, Florida (Origen puertorriqueño)",2022-05-02
+47,Luis Rengifo,Venezuela,27,"Valencia, Venezuela",2021-08-03
+46,mj melendez,Puerto Rico,27,"Miami, Florida (Origen puertorriqueño)",2022-05-02
+48,Ezequiel Tovar,Venezuela,25,"Maracay, Venezuela",2023-04-06
+49,Jeremy Peña,República Dominicana,28,"Santo Domingo, República Dominicana",2022-04-07
+50,Christopher Morel,República Dominicana,26,"Santiago, República Dominicana",2022-05-03
+51,William Contreras,Venezuela,28,"Puerto Cabello, Venezuela",2019-09-20
+52,Isaac Paredes,México,27,"Hermosillo, México",2020-08-17
+53,Yandy Díaz,Cuba,34,"Sagua la Grande, Cuba",2017-04-03
+54,Anthony Volpe,Estados Unidos,25,"New York, New York (Origen italiano)",2023-03-30
+55,Nolan Arenado,Estados Unidos,35,"Newport Beach, California (Origen cubano)",2013-04-28
+56,Luis Robert Jr.,Cuba,28,"Guantánamo, Cuba",2020-07-24
+57,Willy Adames,República Dominicana,30,"Santiago, República Dominicana",2018-05-22
+58,Lourdes Gurriel Jr.,Cuba,32,"Sancti Spíritus, Cuba",2018-06-30
+59,Keibert Ruiz,Venezuela,27,"Valencia, Venezuela",2020-09-05
+60,Maikel Garcia,Venezuela,26,"La Sabana, Venezuela",2022-07-11
+51,William Contreras,Venezuela,28,"Puerto Cabello, Venezuela",2019-09-20
+61,Oneil Cruz,República Dominicana,27,"Nizao, República Dominicana",2021-10-03
+62,Ceddanne Rafaela,Curazao,25,"Willemstad, Curazao",2023-08-28
+63,Ezequiel Duran,República Dominicana,27,"San Juan de la Maguana, República Dominicana",2022-06-04
+64,Wenceel Perez,República Dominicana,26,"Guayubín, República Dominicana",2024-04-08
+65,Andy Pages,Cuba,25,"La Habana, Cuba",2024-04-16
+66,Brayan Rocchio,Venezuela,25,"Caracas, Venezuela",2023-05-16
+67,Orlando Arcia,Venezuela,31,"Anaco, Venezuela",2016-08-19
+68,Luis García Jr.,inst,26,"New York, New York (Origen dominicano)",2020-08-14
+69,Jonatan Clase,República Dominicana,24,"Santo Domingo, República Dominicana",2024-04-15
+70,Bryan De La Cruz,República Dominicana,29,"Santo Domingo, República Dominicana",2021-07-30
+71,Jesús Sánchez,República Dominicana,28,"Higüey, República Dominicana",2020-08-21
+72,Otto Lopez,Canadá,27,"Santo Domingo, República Dominicana",2021-08-17
+73,Nick Ahmed,Estados Unidos,36,"Springfield, Massachusetts",2014-06-29
+74,Joey Meneses,México,34,"Culiacán, México",2022-08-02
+75,Victor Caratini,Puerto Rico,32,"Ponce, Puerto Rico",2017-05-22
+76,Martín Maldonado,Puerto Rico,39,"Naguabo, Puerto Rico",2011-09-03
+77,Rene Pinto,Venezuela,29,"Maracay, Venezuela",2022-04-26
+78,Austin Hedges,Estados Unidos,33,"San Juan Capistrano, California",2015-05-17
+79,Kyle Higashioka,Estados Unidos,36,"Huntington Beach, California",2017-04-10
+80,Iván Herrera,Panamá,26,"Panamá, Panamá",2022-05-24
+70,Bryan De La Cruz,República Dominicana,29,"Santo Domingo, República Dominicana",2021-07-30
+81,Miguel Amaya,Panamá,27,"Chitré, Panamá",2023-05-04
+82,Yainer Diaz,República Dominicana,27,"Azua, República Dominicana",2022-09-02
+83,Freddy Fermin,Venezuela,31,"Puerto Ordaz, Venezuela",2022-07-15
+84,Carlos Narvaez,Venezuela,27,"Maracay, Venezuela",2024-04-29
+85,Pedro Pagés,Venezuela,27,"Maracay, Venezuela",2024-04-07
+86,Luis Campusano,Estados Unidos,27,"Augusta, Georgia (Origen dominicano)",2020-09-04
+87,Christian Bethancourt,Panamá,34,"Panamá, Panamá",2013-09-29
+88,Ali Sánchez,Venezuela,29,"Carora, Venezuela",2020-08-16
+89,Seby Zavala,Estados Unidos,32,"Austin, Texas",2021-06-18
+90,Sebastian Rivero,Venezuela,27,"Maracay, Venezuela",2021-05-08
+91,Jose Herrera,Venezuela,29,"San Carlos, Venezuela",2022-04-09
+92,Korey Lee,Estados Unidos,27,"Escondido, California",2022-08-02
+93,Ben Rortvedt,Estados Unidos,28,"Madison, Wisconsin",2021-04-30
+94,ALEXIS DIAZ,Puerto Rico,29,"Humatas, Puerto Rico",2022-04-08
+95,Edwin Díaz,Puerto Rico,32,"Naguabo, Puerto Rico",2016-06-06
+96,Camilo Doval,República Dominicana,29,"Yamasá, República Dominicana",2021-04-16
+97,Aroldis Chapman,Cuba,38,"Holguín, Cuba",2010-08-31
+98,Robert Suarez,Venezuela,35,"Bolívar, Venezuela",2022-04-07
+99,Carlos Estévez,República Dominicana,33,"Santo Domingo, República Dominicana",2016-04-23
+100,José Alvarado,Venezuela,31,"Maracaibo, Venezuela",2017-05-03
+101,Seranthony Domínguez,República Dominicana,31,"Esperanza, República Dominicana",2018-05-07
+102,Jason Adam,Estados Unidos,34,"Overland Park, Kansas",2018-05-04
+103,Yennier Cano,Cuba,32,"Ciego de Ávila, Cuba",2022-05-11
+104,Griffin Jax,Estados Unidos,31,"Phoenix, Arizona",2021-06-08
+105,Jeff Hoffman,Estados Unidos,33,"Latham, New York",2016-08-20
+106,Hunter Strickland,Estados Unidos,37,"Thomaston, Georgia",2014-09-01
+107,David Robertson,Estados Unidos,41,"Birmingham, Alabama",2008-06-29
+108,Kirby Yates,Estados Unidos,39,"Lihue, Hawaii",2014-06-07
+109,Craig Kimbrel,Estados Unidos,38,"Huntsville, Alabama",2010-05-07
+110,Kenley Jansen,Curazao,38,"Willemstad, Curazao",2010-07-24
+111,Raisel Iglesias,Cuba,36,"Isla de la Juventud, Cuba",2015-04-12
+112,Paul Sewald,Estados Unidos,36,"Las Vegas, Nevada",2017-04-08
+113,Pete Fairbanks,Estados Unidos,32,"Milwaukee, Wisconsin",2019-06-09
+114,Clay Holmes,Estados Unidos,33,"Dothan, Alabama",2018-04-06
+115,Andrés Muñoz,México,27,"Los Mochis, México",2019-09-02
+116,Ryan Helsley,Estados Unidos,31,"Tahlequah, Oklahoma",2019-04-16
+117,Evan Phillips,Estados Unidos,31,"Salisbury, Maryland",2018-09-03
+118,Josh Hader,Estados Unidos,32,"Millersville, Maryland",2017-06-10
+119,Devin Williams,Estados Unidos,31,"Florissant, Missouri",2019-08-07
+120,Jhoan Duran,República Dominicana,28,"Santiago, República Dominicana",2022-04-08
+121,Bryan Abreu,República Dominicana,29,"Santo Domingo, República Dominicana",2019-07-27
+122,Rafael Montero,República Dominicana,35,"Higüey, República Dominicana",2014-05-14
+123,Reynaldo López,República Dominicana,32,"San Pedro de Macorís, República Dominicana",2016-07-19
+124,Luis Gil,República Dominicana,28,"Azua, República Dominicana",2021-08-03
+125,Ronel Blanco,República Dominicana,32,"Santiago, República Dominicana",2022-04-30
+126,Cristopher Sánchez,República Dominicana,29,"La Romana, República Dominicana",2021-06-06
+127,Ranger Suárez,Venezuela,30,"Pie de Cuesta, Venezuela",2018-07-26
+128,Albert Suárez,Venezuela,36,"San Félix, Venezuela",2016-05-03
+129,Yusei Kikuchi,Japón,35,"Morioka, Japón",2019-03-21
+130,Shota Imanaga,Japón,32,"Kitakyushu, Japón",2024-04-01
+131,Yoshinobu Yamamoto,Japón,27,"Bizen, Japón",2024-03-21
+132,Yu Darvish,Japón,39,"Habikino, Japón",2012-04-09
+133,Kenta Maeda,Japón,38,"Tadaoka, Japón",2016-04-06
+134,Chris Sale,Estados Unidos,37,"Lakeland, Florida",2010-08-06
+135,Max Fried,Estados Unidos,32,"Santa Monica, California",2017-08-08
+136,Charlie Morton,Estados Unidos,42,"Flemington, New Jersey",2008-06-14
+137,Aaron Nola,Estados Unidos,33,"Baton Rouge, Louisiana",2015-07-21
+138,Zack Wheeler,Estados Unidos,36,"Smyrna, Georgia",2013-06-18
+139,Freddy Peralta,República Dominicana,30,"Moca, República Dominicana",2018-05-13
+140,Luis Castillo,República Dominicana,33,"Baní, República Dominicana",2017-06-23
+141,Framber Valdez,República Dominicana,32,"Palenque, República Dominicana",2018-08-21
+142,Brayan Bello,República Dominicana,27,"Samaná, República Dominicana",2022-07-06
+143,Kutter Crawford,Estados Unidos,30,"Okeechobee, Florida",2021-09-05
+144,Tanner Houck,Estados Unidos,30,"Collinsville, Illinois",2020-09-15
+145,Grayson Rodriguez,Estados Unidos,26,"Houston, Texas",2023-04-05
+146,Corbin Burnes,Estados Unidos,31,"Bakersfield, California",2018-07-10
+147,Tarik Skubal,Estados Unidos,29,"Hayward, California",2020-08-18
+148,Cole Ragans,Estados Unidos,28,"Crawfordville, Florida",2022-08-04
+149,Seth Lugo,Estados Unidos,36,"Shreveport, Louisiana",2016-07-01
+150,Logan Gilbert,Estados Unidos,29,"Winter Park, Florida",2021-05-13
+140,Luis Castillo,República Dominicana,33,"REGISTRO TRUCO DUPLICADO",2017-06-23
+151,George Kirby,Estados Unidos,28,"Rye, New York",2022-05-08
+152,Bryce Miller,Estados Unidos,27,"Mount Pleasant, Texas",2023-05-02
+153,Bryan Woo,Estados Unidos,26,"Oakland, California",2023-06-03
+154,Pablo López,Venezuela,30,"Cabimas, Venezuela",2018-06-30
+155,Jesús Luzardo,Venezuela,28,"Lima, Perú (Nacionalidad venezolana)",2019-09-11
+156,José Berríos,Puerto Rico,32,"Bayamón, Puerto Rico",2016-04-27
+157,Chris Bassitt,Estados Unidos,37,"Toledo, Ohio",2014-08-30
+158,Kevin Gausman,Estados Unidos,35,"Centennial, Colorado",2013-05-23
+159,Marcus Stroman,Estados Unidos,35,"Medford, New York",2014-05-04
+160,Nestor Cortes,Cuba,31,"Batabanó, Cuba",2018-03-31
